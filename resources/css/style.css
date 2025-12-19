@@ -1,0 +1,164 @@
+
+.height-custom {
+    min-height:60vh;
+}
+
+
+:root {
+    --color-p: #FFFBFE;
+    --color-s: #B02E0C;
+    --color-t: #0B0A07;
+    --color-q: #F0EC57;
+    --color-l: #313008;
+}
+
+/* Navbar */
+
+.nav-item {
+    padding: 5px;
+    margin-right: 5px;
+}
+.nav-link {    
+    color:var(--color-p) !important;
+}
+
+.navbarCustom {
+    background-color: skyblue;
+    border-bottom: var(--color-p) 2px solid;
+    position: fixed;
+    top: 0px;
+    width: 100%;
+    z-index: 2;
+}
+
+.nav-link:hover {
+text-decoration: underline;
+color: var(--color-s) !important;
+text-underline-offset: 5px;
+animation: zoom 0.2s;
+animation-fill-mode: forwards;
+}
+@media only screen and (max-width: 600px) {
+    .nav-link:hover {
+        animation: none;
+    }
+}
+
+
+/* NAVBAR-CATEGORY */
+
+.custom-dropdown {
+    background-color: var(--color-s);
+    box-shadow: 5px 5px var(--color-q);
+    transition: all 0.25s;
+}
+
+.custom-dropdown a {
+    color: var(--color-p);
+}
+
+.custom-dropdown a:hover {
+    background-color: var(--color-s);
+    color: var(--color-p);
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+.badge{
+    margin-right: 10px;
+    background-color: red;
+    border: var(--color-q) 3px solid;
+    color: var(--color-p);
+}
+
+.custom-dropdownUser{
+    background-color: var(--color-s);
+    box-shadow: 5px 5px var(--color-q);
+    transition: all 0.25s;
+
+}
+
+.custom-dropdownUser a{
+    color: var(--color-p);
+}
+
+.custom-dropdownUser a:hover {
+    background-color: var(--color-s);
+    color: var(--color-p);
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+.dropdown-menu a:focus, .dropdown-menu a:active {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.dropdown-toggle:focus {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/*card*/
+
+.cardBorder{
+    margin: 0 auto;
+    background-color: var(--color-t);
+    color: var(--color-p);
+    max-width: 350px;
+    margin-bottom: 100px;
+    
+}
+
+
+.cardBorder:hover{
+    box-shadow: 8px 5px var(--color-p);
+    border-radius: 10px;
+    transition: 0.8s;
+}
+
+.card-body > a {
+    color: var(--color-q);
+
+}
+
+
+.categoryBdg{
+    background-color: var(--color-q);
+    color: var(--color-t) !important;
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+
+
+.heightImgCard{
+    height: 30vh;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+}
+
+/* BUTTONS */
+
+.buttonCust{
+    color: var(--color-t);
+    padding: 10px 30px;
+    border-radius: 10px;
+    border: var(--color-l) 2px solid;
+    transition: 0.8s;
+    background: linear-gradient(90deg, var(--color-q) 50%, var(--color-s)50%);
+    box-shadow: 6px 8px var(--color-s);
+    background-size: 200%;
+    background-position: 0px 0px;
+
+}
+
+.buttonCustHome {
+    padding: 20px 60px;
+    
+
+}
+
+.buttonCust:hover{
+    background-position: -100% 0px;
+    box-shadow: 3px 8px var(--color-l);
+}
